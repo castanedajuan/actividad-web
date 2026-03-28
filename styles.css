@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+header {
+    background: #4a90e2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d1ecff;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #4a90e2;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #a8d0ff;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+}
+
+/* Historia de color */
+/*
+Se utilizó una paleta de colores basada en:
+
+- Azul principal (#4a90e2):
+  Representa confianza, tranquilidad y seguridad. Es ideal para temas de salud mental ya que transmite calma y profesionalismo.
+
+- Azul claro (#d1ecff):
+  Se usa en efectos hover para dar sensación de suavidad y cercanía.
+
+- Gris claro de fondo (#f4f7f9):
+  Proporciona limpieza visual y evita fatiga ocular, generando una experiencia cómoda.
+
+- Gris oscuro (#333):
+  Mejora la legibilidad del texto sin ser tan agresivo como el negro puro.
+
+- Azul oscuro (#2c3e50):
+  Usado en el footer para dar contraste y sensación de estabilidad.
+
+Esta combinación busca reducir el estrés visual del usuario, generar confianza y facilitar la lectura, aspectos clave en una web de ayuda psicológica.
+*/
